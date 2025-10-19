@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cabinet Dentaire Abdorhman — Mirleft</title>
+  <meta name="description" content="Cabinet Dentaire Abderrahmane — Soins dentaires, prothèses, orthodontie, blanchiment. Situé à Mirleft, Sidi Ifni." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo.png" alt="Logo Cabinet Abderrahmane" class="logo" id="clinicLogo">
+        <div>
+          <h1>Cabinet Dentaire Abderrahmane</h1>
+          <p class="sub">Mirleft — Province de Sidi Ifni</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" role="navigation">
+        <a href="#about">Présentation</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#contact">Contact / RDV</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h2> Dentiste Abderrahmane.</h2>
+      <p>Un suivi attentif et du matériel moderne pour prendre soin de votre sourire.</p>
+      <a href="#contact" class="btn">Prendre rendez-vous</a>
+    </div>
+  </section>
+
+  <section id="about" class="container section">
+    <h2>Présentation du cabinet dentaire</h2>
+    <p>
+      Le Cabinet Dentaire Abderrahmane, situé au centre de Mirleft dans la province de Sidi Ifni,
+      est un établissement de référence dans le domaine des soins bucco-dentaires. Créé en 2008,
+      il s’est imposé grâce à la qualité de ses prestations, son professionnalisme et sa proximité
+      avec la population locale.
+    </p>
+    <p>
+      Le cabinet est dirigé par le Docteur Abdorhman, assisté par une secrétaire en charge de l’accueil,
+      la gestion des rendez-vous et le suivi administratif. Le cabinet dispose d’équipements modernes
+      : instruments de chirurgie, système de stérilisation performant, matériel de détartrage et de blanchiment.
+    </p>
+  </section>
+
+  <section id="services" class="container section">
+    <h2>Nos services principaux</h2>
+    <div class="services-grid">
+      <article class="service-card" data-service="soins-conservateurs">
+        <img src="soin_caries.jpg" alt="Soins conservateurs - traitement des caries" class="service-img">
+        <h3>Soins conservateurs</h3>
+        <ul>
+          <li>Traitement des caries</li>
+          <li>Détartrage et polissage</li>
+          <li>Soins des gencives et infections buccales</li>
+        </ul>
+        <button class="btn small view-btn">Voir image</button>
+      </article>
+
+      <article class="service-card" data-service="protheses">
+        <img src="prothese.jpg" alt="Prothèses dentaires" class="service-img">
+        <h3>Prothèses dentaires</h3>
+        <ul>
+          <li>Fabrication de prothèses fixes & amovibles sur mesure</li>
+          <li>Réparations et ajustements</li>
+        </ul>
+        <button class="btn small view-btn">Voir image</button>
+      </article>
+
+      <article class="service-card" data-service="orthodontie">
+        <img src="orthodontie.jpg" alt="Orthodontie — appareils dentaires" class="service-img">
+        <h3>Orthodontie</h3>
+        <ul>
+          <li>Pose d’appareils dentaires</li>
+          <li>Suivi et ajustements réguliers</li>
+        </ul>
+        <button class="btn small view-btn">Voir image</button>
+      </article>
+
+      <article class="service-card" data-service="esthetique">
+        <img src="esthetique.jpg" alt="Soins esthétiques — blanchiment" class="service-img">
+        <h3>Soins esthétiques</h3>
+        <ul>
+          <li>Blanchiment professionnel</li>
+          <li>Restauration esthétique (composites)</li>
+        </ul>
+        <button class="btn small view-btn">Voir image</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="gallery" class="container section">
+    <h2>Galerie</h2>
+    <div class="gallery-grid">
+      <img src="soin_caries.jpg" alt="soin" class="gallery-item">
+      <img src="detartrage.jpg" alt="detartrage" class="gallery-item">
+      <img src="prothese.jpg" alt="prothese" class="gallery-item">
+      <img src="orthodontie.jpg" alt="orthodontie" class="gallery-item">
+    </div>
+  </section>
+
+  <section id="contact" class="container section contact-section">
+    <h2>Contact & Prise de rendez-vous</h2>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Coordonnées</h3>
+        <p><strong>Adresse :</strong> Centre de Mirleft, Province de Sidi Ifni</p>
+        <p><strong>Téléphone :</strong> +212668134969</p>
+        <p><strong>Email :</strong> cabinet.Abderrahmane@example.com</p>
+        <p><strong>Ouverture :</strong> Lun - Ven : 09:00 - 18:00</p>
+      </div>
+
+      <form id="appointmentForm" class="contact-card form-card" autocomplete="off">
+        <h3>Réserver un rendez-vous</h3>
+        <label>Nom complet
+          <input type="text" name="fullname" id="fullname" required maxlength="80" />
+        </label>
+
+        <label>Téléphone
+          <input type="tel" name="phone" id="phone" required pattern="[0-9+\s\-]{6,20}" />
+        </label>
+
+        <label>Service
+          <select name="service" id="service" required>
+            <option value="soins-conservateurs">Soins conservateurs</option>
+            <option value="protheses">Prothèses dentaires</option>
+            <option value="orthodontie">Orthodontie</option>
+            <option value="esthetique">Soins esthétiques</option>
+          </select>
+        </label>
+
+        <label>Date et heure
+          <input type="datetime-local" name="datetime" id="datetime" required />
+        </label>
+
+        <label>Remarques (optionnel)
+          <textarea name="notes" id="notes" rows="3" maxlength="500"></textarea>
+        </label>
+
+        <button type="submit" class="btn">Envoyer la demande</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Cabinet Dentaire Abderrahmane — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="jv.js"></script>
+</body>
+</html>
